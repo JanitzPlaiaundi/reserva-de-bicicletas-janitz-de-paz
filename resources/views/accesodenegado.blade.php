@@ -1,0 +1,1 @@
+<div>Acceso denegado. Debes ser mayor de edad para acceder a esta página.</div>
